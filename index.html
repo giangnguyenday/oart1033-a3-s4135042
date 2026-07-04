@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Interactive A3</title>
+
+    <link rel="stylesheet" type="text/css" href="style.css" />
+
+    <script src="libraries/p5.min.js"></script>
+    <script src="libraries/p5.sound.min.js"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Cormorant+Infant:ital,wght@0,300..700;1,300..700&family=DM+Serif+Display:ital@0;1&family=Italiana&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  </head>
+
+  <body>
+    <audio id="bgMusic" loop>
+      <source src="Bgmusic.mp3" type="audio/mp3" />
+    </audio>
+    <div class="gradient-bg" id="gradientBg"></div>
+    <div id="landingPage">
+      <div id="titleContainer">
+        <h1 id="mainTitle">
+          <span id="First_title"> Soul</span>
+          <span id="Second_title"> Garden</span>
+        </h1>
+
+        <button id="startButton">Start</button>
+      </div>
+    </div>
+
+    <div id="questionPage">
+      <div id="ui">
+        <div id="question">What do you love being called the most?</div>
+
+        <input id="wordInput" type="text" placeholder="answer here..." />
+
+        <div id="savedWords"></div>
+
+        <div id="buttons">
+          <button id="nextButton">→</button>
+
+          <button id="generateButton">Unfold</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="finalPage">
+      <div id="finalText">
+        <div id="dearText">Dear —</div>
+
+        <div id="quote">quote</div>
+
+        <div id="backHome">Back to Homepage</div>  
+      </div>
+
+      <div id="finalControls">
+        <div class="sliderContainer">
+          <label> blur </label>
+
+          <input id="blurSlider" type="range" min="0" max="30" value="18" />
+        </div>
+
+        <div class="sliderContainer">
+          <label> grain </label>
+
+          <input id="grainSlider" type="range" min="0" max="50" value="40" />
+        </div>
+      </div>
+
+      <div id="hideHint">Press H to show/hide UI</div>
+
+      <button id="saveButton">save</button>
+    </div>
+
+    <div id="landingControls">
+      <button id="aboutButton">About</button>
+
+      <div id="muteText">Press M to mute/unmute</div>
+    </div>
+
+    <div id="aboutPopup">
+      <div id="aboutContent">
+        <button id="closeAboutButton">×</button>
+
+        <p>
+          At the end of every day, something grew — a quiet struggle, a small
+          joy, a moment you almost forgot. Garden invites you to pause and
+          notice. Answer a few gentle questions about your day, and watch your
+          words become a living image rendered in shifting visual and color,
+          shaped by how you actually felt. Research shows that just 15 minutes
+          of evening reflection measurably improves emotional clarity and
+          reduces stress. Here, that practice becomes something you can see.
+          Every garden is different. None of them are perfect. They only ask
+          that you show up — honestly, without judgment — and tend to what grew
+          today. Your words stay yours — we never store or share what you
+          reflect on, only use it to grow your garden.
+        </p>
+      </div>
+    </div>
+
+    <script src="sketch.js"></script>
+  </body>
+</html>
